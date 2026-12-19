@@ -29,6 +29,18 @@ MediCare Plus is a web-based healthcare management application developed using *
 - Frontend and backend integration
 - REST API communication
 
+
+## Project Screenshots
+
+Explore the MediCare Plus application interface:
+
+![MediCare Plus Screenshot 1](screenshots/Screenshot%202026-06-11%20173230.jpg)
+
+![MediCare Plus Screenshot 2](screenshots/Screenshot%202026-06-11%20173305.jpg)
+
+![MediCare Plus Screenshot 3](screenshots/Screenshot%202026-06-11%20173325.jpg)
+
+[View All Project Screenshots](screenshots/)
 ## Project Structure
 
 ```text
